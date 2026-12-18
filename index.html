@@ -54,22 +54,26 @@
         <p>&copy; 202X mscgww no rights reserved.</p>
     </footer>
 
-    <script>
-    const images = [
-      'bg1.jpg',
-      'bg2.jpg',
-      'bg3.jpg',
-      'bg4.png',
-      'bg5.png',
-      'bg6.png',
-      'bg7.png',
-      'bg8.png'
-    ];
+<script>
+  const images = [
+    'bg1.jpg',
+    'bg2.jpg',
+    'bg3.jpg',
+    'bg4.png',
+    'bg5.png',
+    'bg6.png',
+    'bg7.png',
+    'bg8.png'
+  ];
 
-    const randomImage = images[Math.floor(Math.random() * images.length)];
+  const lastImage = localStorage.getItem('lastBg');
+  const availableImages = images.filter(img => img !== lastImage);
+  const randomImage = availableImages[Math.floor(Math.random() * availableImages.length)];
 
-    document.body.style.backgroundImage = `url('${randomImage}')`;
-  </script>
+  localStorage.setItem('lastBg', randomImage);
+  document.body.style.backgroundImage = `url('${randomImage}')`;
+</script>
+
 
 </body>
 </html>
