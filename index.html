@@ -56,5 +56,23 @@
     <footer class="copyright-footer">
         <p>&copy; 2025 mscgww no rights reserved.</p>
     </footer>
+
+      <script>
+    const images = [
+      '/bg1.jpg',
+      '/bg2.jpg',
+      '/bg3.jpg',
+      '/bg4.png',
+      '/bg5.png',
+      '/bg6.png',
+      '/bg7.png',
+      '/bg8.png'
+    ];
+
+    const randomImage = images[Math.floor(Math.random() * images.length)];
+
+    document.body.style.backgroundImage = `url('${randomImage}')`;
+  </script>
+
 </body>
 </html>
