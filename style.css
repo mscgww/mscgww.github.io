@@ -10,7 +10,7 @@
 body {
   margin: 0;
   font-family: 'TATSFont', sans-serif;
-  font-weight: normal;
+  font-weight: bold;
   padding: 0;
   min-height: 100vh;
   animation: colorShift 10s ease-in-out infinite alternate;
